@@ -6,6 +6,7 @@
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="TUnit" />
+    <PackageReference Include="System.Text.Json" Condition="'$(TargetFramework)' == 'net8.0'" />
     <!-- The generator compiles against Roslyn 4.8 so the oldest supported SDK can load it; the tests run it on the
          Roslyn a current SDK ships, as an application build would. -->
     <PackageReference Include="Microsoft.CodeAnalysis.CSharp" VersionOverride="5.9.0" />

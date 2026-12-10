@@ -17,6 +17,9 @@
     <PackageVersion Include="System.IO.Pipelines" Version="$(RuntimePackagesVersion)" />
     <PackageVersion Include="Microsoft.Extensions.Hosting.Abstractions" Version="$(RuntimePackagesVersion)" />
     <PackageVersion Include="Microsoft.Extensions.Hosting" Version="$(RuntimePackagesVersion)" />
+    <!-- On net8.0, TUnit's coverage and dependency-model packages bring System.Text.Json 10.0.10
+         (GHSA-jhxf-6qff-p2jg); the test projects lift it there. Later targets have it in the box. -->
+    <PackageVersion Include="System.Text.Json" Version="$(RuntimePackagesVersion)" />
   </ItemGroup>
   <ItemGroup>
     <PackageVersion Include="System.Memory" Version="4.6.3" />
