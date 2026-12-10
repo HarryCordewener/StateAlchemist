@@ -5,6 +5,7 @@
     <RootNamespace>StateAlchemist.Tests</RootNamespace>
   </PropertyGroup>
   <ItemGroup>
+    <PackageReference Include="System.Text.Json" />
     <PackageReference Include="TUnit" />
     <PackageReference Include="PublicApiGenerator" />
     <PackageReference Include="Verify.TUnit" />
