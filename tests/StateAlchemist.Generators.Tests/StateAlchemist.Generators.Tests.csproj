@@ -5,6 +5,7 @@
     <RootNamespace>StateAlchemist.Generators.Tests</RootNamespace>
   </PropertyGroup>
   <ItemGroup>
+    <PackageReference Include="System.Text.Json" />
     <PackageReference Include="TUnit" />
     <!-- The generator compiles against Roslyn 4.8 so the oldest supported SDK can load it; the tests run it on the
          Roslyn a current SDK ships, as an application build would. -->

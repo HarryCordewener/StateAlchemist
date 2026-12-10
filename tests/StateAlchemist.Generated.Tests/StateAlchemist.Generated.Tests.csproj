@@ -12,6 +12,7 @@
     <NoWarn>$(NoWarn);SALCH0209;SALCH0301;SALCH0501</NoWarn>
   </PropertyGroup>
   <ItemGroup>
+    <PackageReference Include="System.Text.Json" />
     <PackageReference Include="TUnit" />
     <!-- The reading sample's test drives it from a real pipe. -->
     <PackageReference Include="System.IO.Pipelines" />

@@ -27,6 +27,7 @@
     <PackageVersion Include="Stateless" Version="5.21.0" />
     <PackageVersion Include="PolySharp" Version="1.17.1" />
     <PackageVersion Include="MinVer" Version="8.0.0" />
+    <PackageVersion Include="System.Text.Json" Version="10.0.16" />
     <PackageVersion Include="TUnit" Version="1.90.6" />
     <PackageVersion Include="TUnit.Core" Version="1.90.6" />
     <PackageVersion Include="TUnit.Assertions" Version="1.90.6" />
