@@ -4,9 +4,9 @@
     "net10.0": {
       "Microsoft.Extensions.TimeProvider.Testing": {
         "type": "Direct",
-        "requested": "[11.0.1, )",
-        "resolved": "11.0.1",
-        "contentHash": "2lLxpcMnu31ZrNwJ3ypqNKlavMvkJ8LhSn9YMgSTxfuyXxJGCvDHdGEyAtlc9NrXVLDA7lcIDqv0T+RnWc4nsg=="
+        "requested": "[11.1.0, )",
+        "resolved": "11.1.0",
+        "contentHash": "MkFvvv18k1EvIai6dwQp3n6QblZL5CI1awwbADbB5qqni6uUxyi+xgodfw4MgGfFDkOQzgZbvMYpZ2Q1Wz5IqQ=="
       },
       "System.IO.Pipelines": {
         "type": "Direct",
@@ -16,15 +16,15 @@
       },
       "TUnit.Assertions": {
         "type": "Direct",
-        "requested": "[1.90.6, )",
-        "resolved": "1.90.6",
-        "contentHash": "el5I5ZZocgb0COes8lXI5d6sbTOupqX9FP3qTVIMvX007igABRpSxmusetoDXjI/dP825fUa/qWwplR+9BcqeQ=="
+        "requested": "[1.92.0, )",
+        "resolved": "1.92.0",
+        "contentHash": "zzQd7yaNIBHHfCWu+71uHdOuQCNxPIIZQmjLWxUHztCN5Nq4HL7DO02UysSD3TwTrF/lSaQK0lys8UrBmyXC0w=="
       },
       "TUnit.Core": {
         "type": "Direct",
-        "requested": "[1.90.6, )",
-        "resolved": "1.90.6",
-        "contentHash": "lnixF890JXRW2GGyeK9aHq3tqgoLkHDH6f4n7q0+njzdfv2ka1FXVOeU3zaqBvwZiOhZf+BtxtXhw4kZFyFVgw=="
+        "requested": "[1.92.0, )",
+        "resolved": "1.92.0",
+        "contentHash": "FMrvHk6kmeyt6zq1+QDWDBiRQE9gZpdAbm6VX8jzqBW3enTyS8GvfOqdr1qQhwtC7sjREiEFhT64xMHyYVEOlA=="
       },
       "statealchemist": {
         "type": "Project"
@@ -40,9 +40,9 @@
     "net11.0": {
       "Microsoft.Extensions.TimeProvider.Testing": {
         "type": "Direct",
-        "requested": "[11.0.1, )",
-        "resolved": "11.0.1",
-        "contentHash": "2lLxpcMnu31ZrNwJ3ypqNKlavMvkJ8LhSn9YMgSTxfuyXxJGCvDHdGEyAtlc9NrXVLDA7lcIDqv0T+RnWc4nsg=="
+        "requested": "[11.1.0, )",
+        "resolved": "11.1.0",
+        "contentHash": "MkFvvv18k1EvIai6dwQp3n6QblZL5CI1awwbADbB5qqni6uUxyi+xgodfw4MgGfFDkOQzgZbvMYpZ2Q1Wz5IqQ=="
       },
       "System.IO.Pipelines": {
         "type": "Direct",
@@ -52,15 +52,15 @@
       },
       "TUnit.Assertions": {
         "type": "Direct",
-        "requested": "[1.90.6, )",
-        "resolved": "1.90.6",
-        "contentHash": "el5I5ZZocgb0COes8lXI5d6sbTOupqX9FP3qTVIMvX007igABRpSxmusetoDXjI/dP825fUa/qWwplR+9BcqeQ=="
+        "requested": "[1.92.0, )",
+        "resolved": "1.92.0",
+        "contentHash": "zzQd7yaNIBHHfCWu+71uHdOuQCNxPIIZQmjLWxUHztCN5Nq4HL7DO02UysSD3TwTrF/lSaQK0lys8UrBmyXC0w=="
       },
       "TUnit.Core": {
         "type": "Direct",
-        "requested": "[1.90.6, )",
-        "resolved": "1.90.6",
-        "contentHash": "lnixF890JXRW2GGyeK9aHq3tqgoLkHDH6f4n7q0+njzdfv2ka1FXVOeU3zaqBvwZiOhZf+BtxtXhw4kZFyFVgw=="
+        "requested": "[1.92.0, )",
+        "resolved": "1.92.0",
+        "contentHash": "FMrvHk6kmeyt6zq1+QDWDBiRQE9gZpdAbm6VX8jzqBW3enTyS8GvfOqdr1qQhwtC7sjREiEFhT64xMHyYVEOlA=="
       },
       "statealchemist": {
         "type": "Project"
@@ -75,9 +75,9 @@
     "net8.0": {
       "Microsoft.Extensions.TimeProvider.Testing": {
         "type": "Direct",
-        "requested": "[11.0.1, )",
-        "resolved": "11.0.1",
-        "contentHash": "2lLxpcMnu31ZrNwJ3ypqNKlavMvkJ8LhSn9YMgSTxfuyXxJGCvDHdGEyAtlc9NrXVLDA7lcIDqv0T+RnWc4nsg=="
+        "requested": "[11.1.0, )",
+        "resolved": "11.1.0",
+        "contentHash": "MkFvvv18k1EvIai6dwQp3n6QblZL5CI1awwbADbB5qqni6uUxyi+xgodfw4MgGfFDkOQzgZbvMYpZ2Q1Wz5IqQ=="
       },
       "System.IO.Pipelines": {
         "type": "Direct",
@@ -87,15 +87,15 @@
       },
       "TUnit.Assertions": {
         "type": "Direct",
-        "requested": "[1.90.6, )",
-        "resolved": "1.90.6",
-        "contentHash": "el5I5ZZocgb0COes8lXI5d6sbTOupqX9FP3qTVIMvX007igABRpSxmusetoDXjI/dP825fUa/qWwplR+9BcqeQ=="
+        "requested": "[1.92.0, )",
+        "resolved": "1.92.0",
+        "contentHash": "zzQd7yaNIBHHfCWu+71uHdOuQCNxPIIZQmjLWxUHztCN5Nq4HL7DO02UysSD3TwTrF/lSaQK0lys8UrBmyXC0w=="
       },
       "TUnit.Core": {
         "type": "Direct",
-        "requested": "[1.90.6, )",
-        "resolved": "1.90.6",
-        "contentHash": "lnixF890JXRW2GGyeK9aHq3tqgoLkHDH6f4n7q0+njzdfv2ka1FXVOeU3zaqBvwZiOhZf+BtxtXhw4kZFyFVgw=="
+        "requested": "[1.92.0, )",
+        "resolved": "1.92.0",
+        "contentHash": "FMrvHk6kmeyt6zq1+QDWDBiRQE9gZpdAbm6VX8jzqBW3enTyS8GvfOqdr1qQhwtC7sjREiEFhT64xMHyYVEOlA=="
       },
       "statealchemist": {
         "type": "Project"
