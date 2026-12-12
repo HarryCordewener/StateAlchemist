@@ -4,15 +4,15 @@
     "net10.0": {
       "TUnit": {
         "type": "Direct",
-        "requested": "[1.90.6, )",
-        "resolved": "1.90.6",
-        "contentHash": "eggqWPqIlte4LmDDySobT5t0Q+B7tdt4L6OzksaO6ESb+iYal/ZQgLnRSsfkcCCSAFoWHs6GSeNny4hTUVXvxw==",
+        "requested": "[1.92.0, )",
+        "resolved": "1.92.0",
+        "contentHash": "z8efWy7FI0UAdSWxnOZAaNVSjAn/AcC/bfck1d1ALRNYMWrfPpuoXQl1jmvmCQ4IReO+tzFwJKcXd25iU637tQ==",
         "dependencies": {
           "Microsoft.Testing.Extensions.CodeCoverage": "18.12.0",
           "Microsoft.Testing.Extensions.Telemetry": "2.5.3",
           "Microsoft.Testing.Extensions.TrxReport": "2.5.3",
-          "TUnit.Assertions": "1.90.6",
-          "TUnit.Engine": "1.90.6"
+          "TUnit.Assertions": "1.92.0",
+          "TUnit.Engine": "1.92.0"
         }
       },
       "Microsoft.ApplicationInsights": {
@@ -87,13 +87,13 @@
       },
       "TUnit.Engine": {
         "type": "Transitive",
-        "resolved": "1.90.6",
-        "contentHash": "7kQWSCpKOWjDcYcysZ/WL7gTUHY4JZWrAkKVCdrVBlKBQBxfC+30ioJnpezgnkxFY7Okwjnu7ClLYELF5zJggA==",
+        "resolved": "1.92.0",
+        "contentHash": "h40GVf35UsIOKiQgNYWUDuJKl348iW8ZkxUOLwsydqklSgeu36AmQGLurbxGrqZHLTXYtLpAzF8q71xto1z/Bg==",
         "dependencies": {
           "Microsoft.Testing.Extensions.TrxReport.Abstractions": "2.5.3",
           "Microsoft.Testing.Platform": "2.5.3",
           "Microsoft.Testing.Platform.MSBuild": "2.5.3",
-          "TUnit.Core": "1.90.6"
+          "TUnit.Core": "1.92.0"
         }
       },
       "statealchemist.model": {
@@ -102,28 +102,28 @@
       "TUnit.Assertions": {
         "type": "CentralTransitive",
         "requested": "[1.90.6, )",
-        "resolved": "1.90.6",
-        "contentHash": "el5I5ZZocgb0COes8lXI5d6sbTOupqX9FP3qTVIMvX007igABRpSxmusetoDXjI/dP825fUa/qWwplR+9BcqeQ=="
+        "resolved": "1.92.0",
+        "contentHash": "zzQd7yaNIBHHfCWu+71uHdOuQCNxPIIZQmjLWxUHztCN5Nq4HL7DO02UysSD3TwTrF/lSaQK0lys8UrBmyXC0w=="
       },
       "TUnit.Core": {
         "type": "CentralTransitive",
         "requested": "[1.90.6, )",
-        "resolved": "1.90.6",
-        "contentHash": "lnixF890JXRW2GGyeK9aHq3tqgoLkHDH6f4n7q0+njzdfv2ka1FXVOeU3zaqBvwZiOhZf+BtxtXhw4kZFyFVgw=="
+        "resolved": "1.92.0",
+        "contentHash": "FMrvHk6kmeyt6zq1+QDWDBiRQE9gZpdAbm6VX8jzqBW3enTyS8GvfOqdr1qQhwtC7sjREiEFhT64xMHyYVEOlA=="
       }
     },
     "net11.0": {
       "TUnit": {
         "type": "Direct",
-        "requested": "[1.90.6, )",
-        "resolved": "1.90.6",
-        "contentHash": "eggqWPqIlte4LmDDySobT5t0Q+B7tdt4L6OzksaO6ESb+iYal/ZQgLnRSsfkcCCSAFoWHs6GSeNny4hTUVXvxw==",
+        "requested": "[1.92.0, )",
+        "resolved": "1.92.0",
+        "contentHash": "z8efWy7FI0UAdSWxnOZAaNVSjAn/AcC/bfck1d1ALRNYMWrfPpuoXQl1jmvmCQ4IReO+tzFwJKcXd25iU637tQ==",
         "dependencies": {
           "Microsoft.Testing.Extensions.CodeCoverage": "18.12.0",
           "Microsoft.Testing.Extensions.Telemetry": "2.5.3",
           "Microsoft.Testing.Extensions.TrxReport": "2.5.3",
-          "TUnit.Assertions": "1.90.6",
-          "TUnit.Engine": "1.90.6"
+          "TUnit.Assertions": "1.92.0",
+          "TUnit.Engine": "1.92.0"
         }
       },
       "Microsoft.ApplicationInsights": {
@@ -198,13 +198,13 @@
       },
       "TUnit.Engine": {
         "type": "Transitive",
-        "resolved": "1.90.6",
-        "contentHash": "7kQWSCpKOWjDcYcysZ/WL7gTUHY4JZWrAkKVCdrVBlKBQBxfC+30ioJnpezgnkxFY7Okwjnu7ClLYELF5zJggA==",
+        "resolved": "1.92.0",
+        "contentHash": "h40GVf35UsIOKiQgNYWUDuJKl348iW8ZkxUOLwsydqklSgeu36AmQGLurbxGrqZHLTXYtLpAzF8q71xto1z/Bg==",
         "dependencies": {
           "Microsoft.Testing.Extensions.TrxReport.Abstractions": "2.5.3",
           "Microsoft.Testing.Platform": "2.5.3",
           "Microsoft.Testing.Platform.MSBuild": "2.5.3",
-          "TUnit.Core": "1.90.6"
+          "TUnit.Core": "1.92.0"
         }
       },
       "statealchemist.model": {
@@ -213,14 +213,14 @@
       "TUnit.Assertions": {
         "type": "CentralTransitive",
         "requested": "[1.90.6, )",
-        "resolved": "1.90.6",
-        "contentHash": "el5I5ZZocgb0COes8lXI5d6sbTOupqX9FP3qTVIMvX007igABRpSxmusetoDXjI/dP825fUa/qWwplR+9BcqeQ=="
+        "resolved": "1.92.0",
+        "contentHash": "zzQd7yaNIBHHfCWu+71uHdOuQCNxPIIZQmjLWxUHztCN5Nq4HL7DO02UysSD3TwTrF/lSaQK0lys8UrBmyXC0w=="
       },
       "TUnit.Core": {
         "type": "CentralTransitive",
         "requested": "[1.90.6, )",
-        "resolved": "1.90.6",
-        "contentHash": "lnixF890JXRW2GGyeK9aHq3tqgoLkHDH6f4n7q0+njzdfv2ka1FXVOeU3zaqBvwZiOhZf+BtxtXhw4kZFyFVgw=="
+        "resolved": "1.92.0",
+        "contentHash": "FMrvHk6kmeyt6zq1+QDWDBiRQE9gZpdAbm6VX8jzqBW3enTyS8GvfOqdr1qQhwtC7sjREiEFhT64xMHyYVEOlA=="
       }
     },
     "net8.0": {
@@ -236,15 +236,16 @@
       },
       "TUnit": {
         "type": "Direct",
-        "requested": "[1.90.6, )",
-        "resolved": "1.90.6",
-        "contentHash": "eggqWPqIlte4LmDDySobT5t0Q+B7tdt4L6OzksaO6ESb+iYal/ZQgLnRSsfkcCCSAFoWHs6GSeNny4hTUVXvxw==",
+        "requested": "[1.92.0, )",
+        "resolved": "1.92.0",
+        "contentHash": "z8efWy7FI0UAdSWxnOZAaNVSjAn/AcC/bfck1d1ALRNYMWrfPpuoXQl1jmvmCQ4IReO+tzFwJKcXd25iU637tQ==",
         "dependencies": {
           "Microsoft.Testing.Extensions.CodeCoverage": "18.12.0",
           "Microsoft.Testing.Extensions.Telemetry": "2.5.3",
           "Microsoft.Testing.Extensions.TrxReport": "2.5.3",
-          "TUnit.Assertions": "1.90.6",
-          "TUnit.Engine": "1.90.6"
+          "System.Text.Json": "10.0.16",
+          "TUnit.Assertions": "1.92.0",
+          "TUnit.Engine": "1.92.0"
         }
       },
       "Microsoft.ApplicationInsights": {
@@ -336,14 +337,14 @@
       },
       "TUnit.Engine": {
         "type": "Transitive",
-        "resolved": "1.90.6",
-        "contentHash": "7kQWSCpKOWjDcYcysZ/WL7gTUHY4JZWrAkKVCdrVBlKBQBxfC+30ioJnpezgnkxFY7Okwjnu7ClLYELF5zJggA==",
+        "resolved": "1.92.0",
+        "contentHash": "h40GVf35UsIOKiQgNYWUDuJKl348iW8ZkxUOLwsydqklSgeu36AmQGLurbxGrqZHLTXYtLpAzF8q71xto1z/Bg==",
         "dependencies": {
           "Microsoft.Testing.Extensions.TrxReport.Abstractions": "2.5.3",
           "Microsoft.Testing.Platform": "2.5.3",
           "Microsoft.Testing.Platform.MSBuild": "2.5.3",
           "System.Threading.Channels": "9.0.0",
-          "TUnit.Core": "1.90.6"
+          "TUnit.Core": "1.92.0"
         }
       },
       "statealchemist.model": {
@@ -358,14 +359,14 @@
       "TUnit.Assertions": {
         "type": "CentralTransitive",
         "requested": "[1.90.6, )",
-        "resolved": "1.90.6",
-        "contentHash": "el5I5ZZocgb0COes8lXI5d6sbTOupqX9FP3qTVIMvX007igABRpSxmusetoDXjI/dP825fUa/qWwplR+9BcqeQ=="
+        "resolved": "1.92.0",
+        "contentHash": "zzQd7yaNIBHHfCWu+71uHdOuQCNxPIIZQmjLWxUHztCN5Nq4HL7DO02UysSD3TwTrF/lSaQK0lys8UrBmyXC0w=="
       },
       "TUnit.Core": {
         "type": "CentralTransitive",
         "requested": "[1.90.6, )",
-        "resolved": "1.90.6",
-        "contentHash": "lnixF890JXRW2GGyeK9aHq3tqgoLkHDH6f4n7q0+njzdfv2ka1FXVOeU3zaqBvwZiOhZf+BtxtXhw4kZFyFVgw=="
+        "resolved": "1.92.0",
+        "contentHash": "FMrvHk6kmeyt6zq1+QDWDBiRQE9gZpdAbm6VX8jzqBW3enTyS8GvfOqdr1qQhwtC7sjREiEFhT64xMHyYVEOlA=="
       }
     }
   }
